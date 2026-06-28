@@ -1,0 +1,16 @@
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Ambiente
+.env
+
+# Arquivos de saída
+*.xlsx
+*.csv
+
+# Arquivos temporários
+*.log
